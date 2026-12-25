@@ -1,9 +1,16 @@
 import { Component } from '@angular/core';
 import { ListaEnlaces } from '../lista-enlaces/lista-enlaces';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import {
+  faInstagram,
+  faPinterest,
+  faYoutube,
+  faTiktok
+} from '@fortawesome/free-brands-svg-icons';
 
 @Component({
   selector: 'app-perfil',
-  imports: [ListaEnlaces],
+  imports: [ListaEnlaces, FontAwesomeModule],
   templateUrl: './perfil.html',
   styleUrl: './perfil.css',
 })
@@ -53,5 +60,10 @@ export class Perfil {
       color: '#FDE2E4'
     }
   ];
+
+  iconoInstagram = faInstagram;
+  iconoPinterest = faPinterest;
+  iconoYoutube = faYoutube;
+  iconoTiktok = faTiktok;
 
 }
