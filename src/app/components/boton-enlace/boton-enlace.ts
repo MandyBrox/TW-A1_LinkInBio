@@ -1,9 +1,14 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-boton-enlace',
-  styleUrl: './boton-enlace.css',
+  imports: [],
   templateUrl: './boton-enlace.html',
+  styleUrl: './boton-enlace.css',
 })
-export class BotonEnlace {}
+export class BotonEnlace {
+  titulo = input.required<string>();
+  url = input.required<string>();
+  icono = input<string>('🧶');
+  color = input<string>('#FAD2E1');
+}

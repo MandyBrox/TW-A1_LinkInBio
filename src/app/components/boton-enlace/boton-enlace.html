@@ -1,1 +1,11 @@
-<p>boton-enlace works!</p>
+<a
+  [href]="url()"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="flex items-center justify-center gap-3 w-full rounded-2xl px-5 py-4 font-semibold text-gray-700 shadow-sm border border-white/70 hover:scale-[1.02] hover:shadow-md transition-all duration-200"
+  [style.background-color]="color()"
+>
+  <span class="text-xl">{{ icono() }}</span>
+  <span>{{ titulo() }}</span>
+  <span class="ml-auto">→</span>
+</a>
