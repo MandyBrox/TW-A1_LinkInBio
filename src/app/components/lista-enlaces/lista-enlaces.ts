@@ -1,9 +1,18 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { BotonEnlace } from '../boton-enlace/boton-enlace';
 
 @Component({
-  imports: [],
   selector: 'app-lista-enlaces',
-  styleUrl: './lista-enlaces.css',
+  imports: [BotonEnlace],
   templateUrl: './lista-enlaces.html',
+  styleUrl: './lista-enlaces.css',
 })
-export class ListaEnlaces {}
+export class ListaEnlaces {
+  enlaces = input.required<{
+    id: number;
+    titulo: string;
+    url: string;
+    icono: string;
+    color: string;
+  }[]>();
+}
