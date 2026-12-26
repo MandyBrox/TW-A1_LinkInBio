@@ -1,59 +1,111 @@
-# TWA1LinkInBio
+# Perfil Link in Bio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+## Descripción
 
-## Development server
+Página de perfil personal tipo Link in Bio de las redes sociales, hecho como trabajo de clase.
 
-To start a local development server, run:
+El objetivo del proyecto es reunir en una única página los principales enlaces a sus redes sociales, creaciones y formas de contacto, mediante una interfaz sencilla, visual y adaptable a dispositivos móviles.
 
-```bash
-ng serve
+## Tecnologías utilizadas
+
+- **Angular:** desarrollo de la aplicación mediante componentes standalone.
+- **TypeScript:** gestión de datos y lógica de los componentes.
+- **Tailwind CSS 4:** diseño y estilos mediante clases de utilidad.
+- **Font Awesome:** iconos de redes sociales.
+
+## Instalación y ejecución
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/MandyBrox/TW-A1_LinkInBio
+   ```
+
+2. Entrar en la carpeta del proyecto:
+
+   ```bash
+   cd TW-A1_LinkInBio
+   ```
+
+3. Instalar las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+4. Iniciar el servidor de desarrollo:
+
+   ```bash
+   ng serve
+   ```
+
+5. Abrir el navegador en:
+
+   ```text
+   http://localhost:4200/
+   ```
+
+## Estructura de componentes
+
+La aplicación está organizada en cuatro componentes principales, además del componente raíz:
+
+- **App:** componente principal que carga el perfil.
+- **Perfil:** contiene la información del usuario, la fotografía, la biografía, los iconos de redes sociales y el proyecto destacado. También gestiona el cambio entre temas.
+- **ListaEnlaces:** recibe un array de enlaces y los muestra mediante un bucle `@for`.
+- **BotonEnlace:** representa cada enlace individual. Recibe el título, la URL, el icono y el color mediante `input()`.
+- **Destacado:** muestra una tarjeta con el último proyecto, su imagen, descripción y enlace.
+
+### Organización de carpetas
+
+```text
+src/
+├── app/
+│   ├── components/
+│   │   ├── perfil/
+│   │   ├── lista-enlaces/
+│   │   ├── boton-enlace/
+│   │   └── destacado/
+│   ├── app.ts
+│   ├── app.html
+│   └── app.css
+├── assets/
+├── styles.css
+└── index.html
+
+public/
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Perfil con fotografía redonda, nombre de usuario y pequeña descripción.
+- Seis enlaces principales presentados como botones.
+- Generación dinámica de los botones a partir de un array mediante `@for`.
+- Comunicación entre componentes mediante `input()`.
+- Accesos directos a Instagram, Pinterest, YouTube y TikTok con iconos de Font Awesome.
+- Tarjeta destacada para mostrar un proyecto especial.
+- Botón para alternar entre tema claro y oscuro, gestionado desde Angular.
+- Diseño responsive y enfoque *mobile-first* para adaptarse a diferentes tamaños de pantalla.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Diseño
 
-```bash
-ng generate component component-name
-```
+El tema claro combina colores pastel con una tarjeta blanca y textos en tonos grises. El tema oscuro utiliza fondos azulados y textos claros para facilitar la lectura.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Se ha dado especial importancia a la visualización en dispositivos móviles, utilizando una distribución centrada, botones amplios y espacios adaptables.
 
-```bash
-ng generate --help
-```
+## Origen del código y recursos utilizados
 
-## Building
+El proyecto se ha desarrollado como ejercicio práctico, utilizando Angular CLI para la creación inicial de la aplicación y sus componentes.
 
-To build the project run:
+Se ha utilizado **ChatGPT (OpenAI)** como herramienta de apoyo durante el desarrollo para:
 
-```bash
-ng build
-```
+- Resolver dudas sobre Angular, TypeScript y Tailwind CSS.
+- Comprender la estructura y comunicación entre componentes.
+- Generar y adaptar fragmentos de código para determinadas funcionalidades y estilos.
+- Detectar y solucionar errores durante la implementación.
+- Recibir explicaciones sobre el funcionamiento del código.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Los fragmentos generados con ayuda de esta herramienta se han revisado, adaptado e integrado en el proyecto. No se ha utilizado una plantilla completa de terceros.
 
-## Running unit tests
+También se han utilizado los paquetes oficiales de Font Awesome para incorporar los iconos de redes sociales.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+El código se ha trabajado de forma progresiva con el objetivo de comprender su funcionamiento y poder explicar las decisiones tomadas durante el desarrollo.
