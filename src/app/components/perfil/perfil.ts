@@ -63,8 +63,8 @@ export class Perfil {
   ];
 
   proyectoDestacado = {
-    titulo: 'Bolso Primavera',
-    descripcion: 'Un bolso tejido a mano con algodón y mucho color. ¡Perfecto para los días de buen tiempo!',
+    titulo: 'Howl Cárdigan',
+    descripcion: 'Inspirado en El Castillo Ambulante',
     imagen: '/cardigan-howl.jpg',
     url: 'https://www.ravelry.com/'
   };
