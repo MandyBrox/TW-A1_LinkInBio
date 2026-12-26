@@ -17,6 +17,12 @@ import {
 })
 export class Perfil {
 
+  temaOscuro = false;
+
+  cambiarTema() {
+    this.temaOscuro = !this.temaOscuro;
+  }
+
   enlaces = [
     {
       id: 1,
