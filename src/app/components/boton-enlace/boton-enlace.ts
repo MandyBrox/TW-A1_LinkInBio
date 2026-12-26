@@ -9,6 +9,5 @@ import { Component, input } from '@angular/core';
 export class BotonEnlace {
   titulo = input.required<string>();
   url = input.required<string>();
-  icono = input<string>('🧶');
   color = input<string>('#FAD2E1');
 }

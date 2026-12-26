@@ -20,44 +20,38 @@ export class Perfil {
   enlaces = [
     {
       id: 1,
-      titulo: 'Tienda de ropa',
+      titulo: 'Tienda prendas terminadas',
       url: 'https://www.etsy.com/',
-      icono: '🧶',
       color: '#FDE2E4'
     },
     {
       id: 2,
       titulo: 'Compra patrones',
       url: 'https://www.ravelry.com/',
-      icono: '🧵',
       color: '#FAD2E1'
     },
     {
       id: 3,
       titulo: 'Todos los tutoriales',
       url: 'https://www.youtube.com/',
-      icono: '▶️',
       color: '#E2ECE9'
     },
     {
       id: 4,
-      titulo: 'Howl Cárdigan',
+      titulo: 'Forth Wing Andarna',
       url: 'https://www.etsy.com/',
-      icono: '📷',
       color: '#BEE1E6'
     },
     {
       id: 5,
       titulo: 'One Piece amigurumis',
       url: 'https://www.etsy.com/',
-      icono: '📌',
       color: '#DFE7FD'
     },
     {
       id: 6,
       titulo: 'Contacto y encargos',
       url: 'mailto:hola@entrehilos.com',
-      icono: '💌',
       color: '#FDE2E4'
     }
   ];

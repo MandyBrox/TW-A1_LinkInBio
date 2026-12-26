@@ -12,7 +12,6 @@ export class ListaEnlaces {
     id: number;
     titulo: string;
     url: string;
-    icono: string;
     color: string;
   }[]>();
 }
