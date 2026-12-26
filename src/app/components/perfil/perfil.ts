@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ListaEnlaces } from '../lista-enlaces/lista-enlaces';
+import { Destacado } from '../destacado/destacado';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import {
   faInstagram,
@@ -10,7 +11,7 @@ import {
 
 @Component({
   selector: 'app-perfil',
-  imports: [ListaEnlaces, FontAwesomeModule],
+  imports: [ListaEnlaces, FontAwesomeModule, Destacado],
   templateUrl: './perfil.html',
   styleUrl: './perfil.css',
 })
@@ -60,6 +61,13 @@ export class Perfil {
       color: '#FDE2E4'
     }
   ];
+
+  proyectoDestacado = {
+    titulo: 'Bolso Primavera',
+    descripcion: 'Un bolso tejido a mano con algodón y mucho color. ¡Perfecto para los días de buen tiempo!',
+    imagen: '/cardigan-howl.jpg',
+    url: 'https://www.ravelry.com/'
+  };
 
   iconoInstagram = faInstagram;
   iconoPinterest = faPinterest;
